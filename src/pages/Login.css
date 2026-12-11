@@ -1,0 +1,62 @@
+.pagina-login {
+
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: #ffffff;
+padding: 20px;
+box-sizing: border-box;
+ }
+
+.formulario-login {
+
+    background-color: white;
+    width: 1000%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ff1c1c15;
+    box-sizing: border-box;
+}
+
+.formulario-login h1 {
+
+    color: #184074;
+    font-size: 24px;
+    text-align: center;
+}
+
+.pagina-login h2 {
+
+    color: #525050;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 25px;
+ }
+
+.formulario-login .botao {
+
+        width: 100%;
+        margin: 10px 0 0;
+}
+/* No seu arquivo Login.css */
+
+.pagina-login {
+
+  background-image: url('c:\Users\RES0098355\Downloads\Gemini_Generated_Image_5vz9j45vz9j45vz9.jpeg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.formulario-login {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
